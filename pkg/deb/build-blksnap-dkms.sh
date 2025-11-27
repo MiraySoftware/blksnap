@@ -44,10 +44,10 @@ else
 fi
 
 cat > ${BUILD_DIR}/debian/changelog << EOF
-blksnap-dkms (${VERSION}) stable; urgency=low
+blksnap-dkms-miray (${VERSION}) stable; urgency=low
 
   * Release.
- -- Veeam Software Group GmbH <veeam_team@veeam.com>  $(date -R)
+ -- Miray Software AG <support@miray.de>  $(date -R)
 EOF
 
 cd ${BUILD_DIR} && dpkg-buildpackage -us -uc -b

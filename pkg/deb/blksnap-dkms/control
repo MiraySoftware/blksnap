@@ -1,20 +1,18 @@
-Source: blksnap-dkms
+Source: blksnap-dkms-miray
 Section: kernel
 Priority: optional
-Maintainer: Veeam Software Group GmbH <veeam_team@veeam.com>
+Maintainer: Miray Software AG <support@miray.de>
 Build-Depends: debhelper (>= 10.0.0), dh-dkms | dkms
-Homepage: https://github.org/veeam/blksnap
+Homepage: https://github.com/MiraySoftware/blksnap
 Testsuite: autopkgtest-pkg-dkms
 
-Package: blksnap
+Package: blksnap-miray
 Architecture: amd64
 Depends: dkms, ${misc:Depends}
-Conflicts: veeamsnap
+Conflicts: veeamsnap, blksnap
 Replaces: veeamsnap
-Recommends: blksnap-tools, linux-headers-generic | linux-headers-amd64 | linux-headers
-Suggests: blksnap-dev
-Description: Veeam Agent for Linux (kernel module)
+Recommends: linux-headers-generic | linux-headers-amd64 | linux-headers
+Description: Blksnap module for Linux kernel
  This kernel module implements snapshot and changed block tracking
- functionality used by Veeam Agent for Linux - simple and FREE backup agent
- designed to ensure the Availability of your Linux server instances, whether
- they reside in the public cloud or on premises.
+ functionality used by HDClone/X.
+ Based on the kernel module of Veeam Agent for Linux.
