@@ -1,7 +1,7 @@
 Source: blksnap-dkms-miray
 Section: kernel
 Priority: optional
-Maintainer: Miray Software AG <support@miray.de>
+Maintainer: Miray Software AG <oss@miray.de>
 Build-Depends: debhelper (>= 10.0.0), dh-dkms | dkms
 Homepage: https://github.com/MiraySoftware/blksnap
 Testsuite: autopkgtest-pkg-dkms

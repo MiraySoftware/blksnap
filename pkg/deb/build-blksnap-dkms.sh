@@ -47,7 +47,7 @@ cat > ${BUILD_DIR}/debian/changelog << EOF
 blksnap-dkms-miray (${VERSION}) stable; urgency=low
 
   * Release.
- -- Miray Software AG <support@miray.de>  $(date -R)
+ -- Miray Software AG <oss@miray.de>  $(date -R)
 EOF
 
 cd ${BUILD_DIR} && dpkg-buildpackage -us -uc -b
