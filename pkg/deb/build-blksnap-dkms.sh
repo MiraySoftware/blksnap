@@ -50,6 +50,6 @@ blksnap-dkms-miray (${VERSION}) stable; urgency=low
  -- Miray Software AG <oss@miray.de>  $(date -R)
 EOF
 
-cd ${BUILD_DIR} && dpkg-buildpackage -us -uc -b
+cd ${BUILD_DIR} && dpkg-buildpackage -us -uc -A
 
 cd ${CURR_DIR}

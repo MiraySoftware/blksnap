@@ -7,11 +7,11 @@ Homepage: https://github.com/MiraySoftware/blksnap
 Testsuite: autopkgtest-pkg-dkms
 
 Package: blksnap-miray
-Architecture: amd64
+Architecture: all
 Depends: dkms, ${misc:Depends}
 Conflicts: veeamsnap, blksnap
 Replaces: veeamsnap
-Recommends: linux-headers-generic | linux-headers-amd64 | linux-headers
+Recommends: linux-headers-generic | linux-headers
 Description: Blksnap module for Linux kernel
  This kernel module implements snapshot and changed block tracking
  functionality used by HDClone/X.
