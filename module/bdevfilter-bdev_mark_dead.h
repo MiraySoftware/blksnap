@@ -47,6 +47,7 @@ static struct ftrace_ops ops_bdev_mark_dead = {
 	.func = ftrace_handler_bdev_mark_dead,
 	.flags = FTRACE_OPS_FL_DYNAMIC |
 		FTRACE_OPS_FL_SAVE_REGS |
+		FTRACE_OPS_FL_SAVE_REGS_IF_SUPPORTED |
 		FTRACE_OPS_FL_IPMODIFY |
 		FTRACE_OPS_FL_PERMANENT,
 };

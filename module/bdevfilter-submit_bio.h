@@ -75,6 +75,7 @@ static struct ftrace_ops ops_submit_bio_noacct = {
 	.func = ftrace_handler_submit_bio_noacct,
 	.flags = FTRACE_OPS_FL_DYNAMIC |
 		FTRACE_OPS_FL_SAVE_REGS |
+		FTRACE_OPS_FL_SAVE_REGS_IF_SUPPORTED |
 		FTRACE_OPS_FL_IPMODIFY |
 		FTRACE_OPS_FL_PERMANENT,
 };
